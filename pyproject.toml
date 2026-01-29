@@ -1,0 +1,13 @@
+[project]
+name = "rope-learning"
+version = "0.1.0"
+description = "Learning RoPE (Rotary Position Embedding) in JAX"
+requires-python = ">=3.10"
+dependencies = [
+    "jax[cuda12]",
+    "jaxlib",
+    "einops",
+]
+
+[tool.uv]
+dev-dependencies = []
